@@ -19,7 +19,7 @@ helps estimate the cost of a launch, which is useful for a company bidding again
 | 7 | `notebooks/07_plotly_dash_dashboard.ipynb` | Interactive dashboard (runs `spacex_dash_app.py`) |
 | 8 | `notebooks/08_predictive_analysis_classification.ipynb` | Logistic Regression, SVM, Decision Tree, KNN, tuned and compared |
 | - | `spacex_dash_app.py` | Plotly Dash application |
-| - | `outputs/` | Charts, tables and maps produced by the notebooks |
+| - | `notebooks/outputs/` | Charts, tables and maps produced by the notebooks |
 
 ## How to run
 
